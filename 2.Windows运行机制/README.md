@@ -1,13 +1,21 @@
-﻿# Windows运行机制
+# Windows运行机制
 
-## 1.Windows 内存管理
+## 主题说明
 
-├─01_HardwareMemory
-├─02_WindowsKernelMemory
-├─03_ProcessVirtualMemory
-├─04_UserModeMemory
-├─05_CLRMemoryModel
-├─06_DebuggingTools
-└─07_CaseStudies
+当前目录预留给 Windows 内核、内存管理、进程虚拟内存、通信机制和中断相关知识，用于承接 CLR 与系统层之间的认知。
 
-## 2.Windows 通信与硬件中断
+## 学习导航
+
+- 规划方向 1：Windows 内存管理
+- 规划方向 2：Windows 通信与硬件中断
+
+## 当前状态
+
+- 成熟度：占位中
+- 说明：已有方向草图，但尚未建立计划页和专题体系。
+
+## 维护约定
+
+- 暂不强制任务编号。
+- 后续优先补计划页或方向拆分，再进入具体专题正文。
+- 若某一方向连续新增 3 篇以上笔记，升级为“建设中”目录。
